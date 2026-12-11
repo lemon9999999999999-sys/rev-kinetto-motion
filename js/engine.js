@@ -26,7 +26,7 @@ K.drawItems = function (ctx, items, o) {
     var sl = f / (f + it._l.z), sr = f / (f + it._r.z);
     var xl = cx + it._l.x * sl, xr = cx + it._r.x * sr;
     var back = it._c < 0, tex = it.tex, tw = tex.width, th = tex.height;
-    var fade = K.ease.clamp(1 - (it._d - 300) / 900, .15, 1) * (it.alpha == null ? 1 : it.alpha);
+    var fade = K.ease.clamp(1 - (it._d - 500) / 1100, .2, 1) * (it.alpha == null ? 1 : it.alpha);
     if (fade <= .01 || Math.abs(xr - xl) < .5) return;
     ctx.globalAlpha = fade;
     for (var i = 0; i < N; i++) {
@@ -41,8 +41,8 @@ K.drawItems = function (ctx, items, o) {
     var shade = (1 - Math.abs(it._c)) * .38;
     if (shade > .02) {
       ctx.globalAlpha = fade * shade; ctx.fillStyle = "#000";
-      var top = cy + it.y * Math.min(sl, sr) - it.h * Math.min(sl, sr) / 2;
-      ctx.fillRect(Math.min(xl, xr), top, Math.abs(xr - xl), it.h * Math.max(sl, sr));
+      var hl = it.h * sl / 2, hr = it.h * sr / 2, yl = cy + it.y * sl, yr = cy + it.y * sr;
+      ctx.beginPath(); ctx.moveTo(xl, yl - hl); ctx.lineTo(xr, yr - hr); ctx.lineTo(xr, yr + hr); ctx.lineTo(xl, yl + hl); ctx.closePath(); ctx.fill();
     }
   });
   ctx.globalAlpha = 1;
