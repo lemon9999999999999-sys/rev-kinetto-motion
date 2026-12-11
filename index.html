@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kinetto — finished design into living motion</title>
+<meta name="description" content="Kinetto turns finished design into polished motion, without sending you into a video editor.">
+<meta name="theme-color" content="#f5f5f7">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/sections.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body>
+<div id="loader"><div class="ld-mark"><i></i><i></i><i></i><i></i></div><div class="ld-num"><span id="ldn">0</span>%</div></div>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#top" aria-label="Kinetto home"><span class="logo-mark"><i></i><i></i><i></i></span>kinetto</a>
+  <nav class="nav-links" id="navlinks">
+    <a href="#presets">Presets</a><a href="#editor">Editor</a><a href="#mcp">MCP</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
+  </nav>
+  <a class="btn btn-dark btn-sm" href="#pricing">Open Kinetto</a>
+  <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow rv">Designed already</p>
+    <h1 class="mega rv">Now make<br>it <em>move</em></h1>
+    <p class="lead rv">Kinetto turns finished design into polished motion — without sending you into a video editor.</p>
+    <div class="cta-row rv"><a class="btn btn-dark" href="#presets">Start creating <span class="arr">→</span></a><a class="btn btn-ghost" href="#editor">See how it works</a></div>
+    <p class="micro rv">No account required · Runs in your browser</p>
+  </div>
+  <div class="hero-stage"><canvas id="hero-canvas"></canvas><div class="hero-hint">Move your pointer</div></div>
+</section>
+
+<section class="marquee" aria-hidden="true"><div class="mq-track" id="mq"></div></section>
+
+<section class="sec" id="presets">
+  <div class="sec-head rv"><p class="eyebrow">Start with the good part</p>
+    <h2 class="h2">Hundreds of handcrafted motion presets, built for designers.</h2>
+    <p class="lead">Pick the movement. Drop in your work. Skip the blank timeline.</p></div>
+  <div class="pre-wrap">
+    <div class="pre-stage rv"><canvas id="pre-canvas"></canvas><div class="pre-tag"><b id="pre-name">Carousels</b><span id="pre-count">48 presets</span></div></div>
+    <div class="pre-tiles" id="pre-tiles" role="tablist" aria-label="Preset categories"></div>
+  </div>
+</section>
+
+<section class="sec sec-dark" id="editor">
+  <div class="sec-head rv"><p class="eyebrow">Make it your own in the editor</p>
+    <h2 class="h2">Take the shortcut. Kill the <em>(template)</em> look.</h2></div>
+  <div class="ed-wrap">
+    <div class="ed-steps" id="ed-steps">
+      <button class="ed-step on" data-s="0"><span>01</span><b>Swap the media</b><p>Drop in your pictures or clips. The movement stays as it is.</p></button>
+      <button class="ed-step" data-s="1"><span>02</span><b>Add type</b><p>Titles or a logo in any of 1,900+ fonts, animated in and out.</p></button>
+      <button class="ed-step" data-s="2"><span>03</span><b>Change the background</b><p>A solid fill, a gradient or your own picture behind the cards.</p></button>
+      <button class="ed-step" data-s="3"><span>04</span><b>Stack shots</b><p>Chain presets into one film, joined by ten kinds of transition.</p></button>
+    </div>
+    <div class="ed-view"><canvas id="ed-canvas"></canvas>
+      <div class="ed-bar"><div class="ed-chips" id="ed-chips"></div><div class="ed-prog"><i id="ed-prog"></i></div></div></div>
+  </div>
+</section>
+
+<section class="sec" id="distort">
+  <div class="sec-head rv center"><p class="eyebrow">Distort anything</p>
+    <h2 class="h2">Start from something finished, then make it unmistakably <em>(yours)</em>.</h2></div>
+  <div class="dist rv"><canvas id="dist-canvas"></canvas>
+    <div class="dist-ctl"><label for="dist-range">Amount</label><input id="dist-range" type="range" min="0" max="100" value="0"><output id="dist-out">0%</output></div></div>
+</section>
+
+<section class="sec sec-black" id="mcp">
+  <div class="mcp">
+    <div class="rv"><p class="eyebrow light">Connect your AI agent through</p><h2 class="h2 light">MCP</h2>
+      <p class="lead light">It can build the sequence inside the editor while you stay in charge of the direction. Give it the assets, the brief and the constraints.</p></div>
+    <div class="term rv"><div class="term-bar"><i></i><i></i><i></i><span>agent — kinetto-mcp</span></div><pre id="term" aria-live="polite"></pre></div>
+  </div>
+</section>
+
+<section class="sec" id="devices">
+  <div class="dev">
+    <div class="sec-head rv"><p class="eyebrow">On every device</p><h2 class="h2">Start on desktop. Pick it up on tablet. Finish on your phone.</h2>
+      <p class="lead">Create a free account and your projects follow you, with 1 GB of media storage in the cloud.</p></div>
+    <div class="dev-art rv"><div class="d-desk"><i></i><i></i><i></i></div><div class="d-tab"><i></i><i></i></div><div class="d-phone"><i></i></div></div>
+  </div>
+</section>
+
+<section class="sec" id="export">
+  <div class="sec-head rv"><p class="eyebrow">Make it once. Send it out</p><h2 class="h2">Built for the places design gets seen.</h2>
+    <p class="lead">Feeds, portfolios, case studies, launches. Export in social-ready formats, up to 4K at 60 FPS on Pro.</p></div>
+  <div class="exp rv" id="exp"></div>
+</section>
+
+<section class="sec sec-tint" id="pricing">
+  <div class="sec-head rv center"><p class="eyebrow">Try the whole editor before we ask for your email</p>
+    <h2 class="h2">Make something first. Decide what you need later.</h2><p class="lead">No card required.</p>
+    <div class="seg" id="seg"><button class="on" data-b="m">Monthly</button><button data-b="y">Yearly <small>−33%</small></button></div></div>
+  <div class="plans">
+    <article class="plan rv"><h3>Guest</h3><p class="pl-sub">Just try it</p><p class="price">$0</p><p class="pl-note">No signup</p>
+      <ul><li>No account</li><li>Your own media</li><li>Works in your browser</li><li>Projects stay local</li><li>720p MP4, 10 exports a month</li></ul><a class="btn btn-ghost" href="#top">Open Kinetto</a></article>
+    <article class="plan rv"><h3>Free</h3><p class="pl-sub">Save your work</p><p class="price">$0</p><p class="pl-note">With a free account</p>
+      <ul><li>Cloud projects</li><li>Access across devices</li><li>1 GB media storage</li><li>720p MP4, 10 exports a month</li></ul><a class="btn btn-ghost" href="#top">Create free account</a></article>
+    <article class="plan plan-pro rv"><span class="badge">Most popular</span><h3>Pro</h3><p class="pl-sub">Remove the limits</p><p class="price">$<b id="pro-price">15</b><small> / month</small></p><p class="pl-note" id="pro-note">Billed monthly</p>
+      <ul><li>50 GB media storage</li><li>Unlimited exports</li><li>Up to 4K, MP4 and WebM</li><li>AI apps (MCP)</li></ul><a class="btn btn-light" href="#top">Go Pro</a></article>
+  </div>
+  <p class="fine rv">Prices in USD. Taxes may apply at checkout. Full refund within 14 days of a first payment.</p>
+</section>
+
+<section class="sec" id="faq">
+  <div class="sec-head rv"><p class="eyebrow">Questions</p><h2 class="h2">Good to know.</h2></div>
+  <div class="faq rv" id="faq-list"></div>
+</section>
+
+<section class="final">
+  <h2 class="mega sm rv">Put your work in.<br>See where it <em>moves</em></h2>
+  <p class="lead rv">No signup. No setup. Nothing to configure first.</p>
+  <div class="cta-row center rv"><a class="btn btn-dark" href="#presets">Start creating <span class="arr">→</span></a><a class="btn btn-ghost" href="#presets">Explore presets</a></div>
+</section>
+</main>
+
+<footer class="foot"><a class="logo" href="#top"><span class="logo-mark"><i></i><i></i><i></i></span>kinetto</a>
+  <div class="foot-links"><a href="#presets">Presets</a><a href="#editor">Editor</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
+  <p>© 2026 Kinetto. Made for people who design.</p></footer>
+
+<script src="js/config.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/art.js"></script>
+<script src="js/presets.js"></script>
+<script src="js/stage.js"></script>
+<script src="js/distort.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>
