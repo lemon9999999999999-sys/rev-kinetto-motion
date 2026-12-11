@@ -13,7 +13,7 @@ K.LAYOUT = {
     var R = 520, out = [], rot = t * .35 + m.x * .6;
     for (var i = 0; i < n; i++) {
       var a = i / n * Math.PI * 2 + rot;
-      out.push({ x: Math.sin(a) * R, y: Math.sin(a * 2 + t) * 14 - m.y * 40, z: Math.cos(a) * R, ry: -a, w: 230, h: 310 });
+      out.push({ x: Math.sin(a) * R, y: Math.sin(a * 2 + t) * 14 - m.y * 40, z: Math.cos(a) * R + R * .85, ry: Math.PI - a, w: 230, h: 310 });
     }
     return out;
   },
@@ -30,7 +30,7 @@ K.LAYOUT = {
     var out = [], rot = t * .5 + m.x * .5;
     for (var i = 0; i < n; i++) {
       var a = i * .62 + rot, yy = ((i / n) - .5) * 520 + Math.sin(t * .6) * 20;
-      out.push({ x: Math.sin(a) * 340, y: yy, z: Math.cos(a) * 340 + 60, ry: -a, w: 190, h: 250 });
+      out.push({ x: Math.sin(a) * 340, y: yy, z: Math.cos(a) * 340 + 300, ry: Math.PI - a, w: 190, h: 250 });
     }
     return out;
   },
